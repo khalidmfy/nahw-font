@@ -39,7 +39,7 @@ input[type=range]{accent-color:var(--red);width:130px}
 details{margin-top:18px;border-block:1px solid var(--line)}summary{cursor:pointer;min-height:44px;padding:8px 0;font-weight:600}
 ol{list-style:none;margin:0;padding:0}#list{padding-inline:10px}li{padding:10px 0;border-top:1px solid var(--line)}li .nahw{font-size:25px;line-height:2.2}li small{display:block;font-size:14px;color:var(--soft)}
 .groups h3.part{font:400 32px/1.5 "Kitab Title",serif;margin:22px 0 0;padding-top:14px;border-top:2px solid var(--ink)}.groups{display:grid;gap:18px;margin-top:18px}h3{font-size:16px;font-weight:600;margin:0 0 8px}.chips{display:flex;flex-wrap:wrap;gap:8px}
-.rule{border-top:1px solid var(--line)}.rule .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:22px 40px}.rule h2{font-size:30px}
+.rule{border-top:1px solid var(--line)}.rule .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:22px 40px}.rule h2{font-size:30px}.rule .in:has(>div:nth-child(4)){grid-template-columns:repeat(auto-fit,minmax(min(100%,max(260px,40%)),1fr))}
 .get{display:inline-block;font:600 18px/1.5 "Readex UI",Tahoma,sans-serif;padding:11px 24px;border-radius:4px;border:0;text-decoration:none;cursor:pointer}.head .get{display:block;width:fit-content;background:#fff;color:#5a147c;margin-top:12px;padding:11px 24px;font-size:18px}.word .get{background:var(--field);color:#fff;margin-top:14px}.got{min-height:1.7em;font-size:14px;margin:8px 0 0}.word{border-top:1px solid var(--line)}.word ol{list-style:arabic-indic;padding-inline-start:24px}.word li{border:0;padding:3px 0}
 footer{border-top:1px solid var(--line)}.rights{margin-top:14px;font-size:14px;color:var(--soft)}.rights a{color:inherit}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
@@ -71,8 +71,9 @@ footer{border-top:1px solid var(--line)}.rights{margin-top:14px;font-size:14px;c
 <div class="groups" id="groups"></div>
 </div></section>
 <section class="band rule"><div class="in">
+<div><h2>كيف يعرف الخطأ؟</h2><p>بُني على قواعد النحو بابًا بابًا، وعلى قائمة من الأخطاء الشائعة. فوراء كل تلوين قاعدة أو خطأ معروف.</p></div>
 <div><h2>يتلون</h2><p>حين تظهر علامة الإعراب في الحروف، كالواو والياء والنون، ويدل ما حول الكلمة على خطئها. وحين تُكتب كلمة من الأخطاء الشائعة.</p></div>
-<div><h2>يسكت</h2><p>حين يحتمل الكلام وجهًا صحيحًا، أو تبعد الكلمة عن عاملها. فالسكوت ليس شهادة بأن الجملة صواب.</p></div>
+<div><h2>يسكت</h2><p>حين تكون علامة الإعراب حركة لم تكتبها، أو يحتمل الكلام وجهًا صحيحًا، أو تبعد الكلمة عن عاملها. فالسكوت ليس شهادة بأن الجملة صواب.</p></div>
 <div><h2>لا يفهم المعنى</h2><p>يحكم بشكل الكلمات وترتيبها في الجملة. لذلك يسكت كثيرًا عند التقديم والتأخير. وقد يلوّن كلمة صحيحة في النادر، فلا يغني عن المراجعة.</p></div>
 </div></section>
 <section class="band word"><div class="in"><h2>استعمل الخط في وورد</h2>

@@ -11,6 +11,10 @@
 
 ![أمثلة من الخط](examples.png)
 
+## كيف يعرف الخطأ؟
+
+بُني على قواعد النحو بابًا بابًا، وعلى قائمة من الأخطاء الشائعة. فوراء كل تلوين قاعدة أو خطأ معروف. ويقوم الخط على قواعد نحوية مكتوبة، لا على نموذج مدرَّب.
+
 ## معنى الألوان
 
 | اللون | معناه |
@@ -72,6 +76,7 @@
 ## ما لا يفعله الخط
 
 - **يفوته بعض الخطأ.** يحكم بشكل الكلمات وترتيبها في السطر، ولا يفهم المعنى. فالسكوت ليس شهادة بأن الجملة صواب.
+- **لا يحكم على حركة لم تكتبها.** إذا كانت علامة الإعراب ضمة أو فتحة أو كسرة لم تُكتب، سكت.
 - **قد يلوّن كلمة صحيحة، وهذا نادر.**
 - **لا يغني عن المراجعة.**
 
@@ -104,6 +109,8 @@
 ### [Try it in your browser, nothing to install](https://khalidmfy.github.io/nahw-font/)
 
 The rules live inside the font file itself. There is no add-in and no internet connection, and your text is never changed. Choose the font in Word and write.
+
+The font works from written grammar rules, topic by topic, and a list of common mistakes. It does not use a trained model.
 
 ## The colours
 
@@ -140,6 +147,7 @@ Tested in Word on Windows. The try-out page was tested in Chrome.
 ## Limits
 
 - **It misses some mistakes.** It judges by the shape and order of words on the line, not by meaning. If a sentence stays black, that does not prove it is correct.
+- **It does not judge a vowel you did not write.** When the case ending is a short vowel left out of the text, the font stays silent.
 - **It can colour a correct word, but rarely.**
 - **It does not replace proofreading.**
 
