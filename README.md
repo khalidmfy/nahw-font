@@ -5,7 +5,7 @@
 **إعداد: د. خالد بن سليمان المليفي**
 <br>khalidmfy@gmail.com
 
-**خط يلوّن الخطأ وأنت تكتب.** النسخة 1.01، ٢٠٢٦
+**خط يلوّن الخطأ وأنت تكتب.** النسخة 1.02، ٢٠٢٧
 
 ### [جرّبه الآن في المتصفح بلا تثبيت](https://khalidmfy.github.io/nahw-font/)
 
@@ -44,7 +44,7 @@
 | سافر فاطمة إلى المدينة | سافر | سافرت | تأنيث الفعل |
 | ذهبت محمد إلى المدرسة | ذهبت (برتقالي) | ذهب | تذكير الفعل |
 
-وفي الخط ٥٧ بابًا في القواعد النحوية، وأمثلتها كلها في صفحة التجربة.
+وفي الخط ٦٢ بابًا في القواعد النحوية، وأمثلتها كلها في صفحة التجربة.
 
 ## أمثلة من الأخطاء الشائعة
 
@@ -64,11 +64,15 @@
 
 وفي الخط ٢١ بابًا في الأخطاء الشائعة.
 
+## الجديد في 1.02
+
+التمييز بين «مِن» و«مَن» من السياق، بلا حركات. ينبّه الخط على: استفدت من المعلمون، ورسالة من أبوك، ومن هم المسؤولين. ويسكت حيث يصح الاستفهام، مثل: عرفت من المعلمون الجدد.
+
+من ثبّت نسخة سابقة يثبّت هذه مكانها.
+
 ## الجديد في 1.01
 
 تذكير الفعل وتأنيثه مع الفاعل وأسماء الأشخاص: سافر فاطمة، سافرت الطالب، يتعلم فاطمة، تتعلم محمد. ويسكت الخط حيث يجوز الوجهان، مثل: طلع الشمس، وحيث يكون الاسم مفعولا به، مثل: زار فاطمة.
-
-من ثبّت النسخة السابقة يثبّت هذه مكانها.
 
 ## استعماله في وورد
 
@@ -112,7 +116,7 @@
 
 **By Dr. Khalid Sulaiman Al-Mulaify** · khalidmfy@gmail.com
 
-**An Arabic font that colours grammar mistakes as you type.** Version 1.01, 2026.
+**An Arabic font that colours grammar mistakes as you type.** Version 1.02, 2027.
 
 ### [Try it in your browser, nothing to install](https://khalidmfy.github.io/nahw-font/)
 
@@ -142,13 +146,17 @@ The font works from written grammar rules, topic by topic, and a list of common 
 | استلمت رسالتك | استلمت | تسلمت | Correct, but another word is better |
 | سافر فاطمة إلى المدينة | سافر | سافرت | Feminine verb before a feminine subject |
 
-The font covers 57 grammar topics and 21 topics of common mistakes. All of them, with examples, are on the try-out page.
+The font covers 62 grammar topics and 21 topics of common mistakes. All of them, with examples, are on the try-out page.
+
+## New in 1.02
+
+The font tells the preposition *min* from the noun *man* by their context, with no vowel signs. It marks استفدت من المعلمون, رسالة من أبوك and من هم المسؤولين, and stays silent where a question is right: عرفت من المعلمون الجدد.
+
+If you installed an earlier version, install this one over it.
 
 ## New in 1.01
 
 Verb gender with its subject, including personal names: سافر فاطمة, سافرت الطالب, يتعلم فاطمة, تتعلم محمد. The font stays silent where grammarians allow both forms (طلع الشمس) and where the name may be the object (زار فاطمة).
-
-If you installed the earlier version, install this one over it.
 
 ## Use it in Word
 

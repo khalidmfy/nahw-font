@@ -1,5 +1,5 @@
 ﻿خط القواعد النحوية والأخطاء الشائعة: الحقوق والمصادر
-النسخة 1.01، 30 ديسمبر 2026
+النسخة 1.02، 1 يناير 2027
 
 ١. القواعد والأخطاء الشائعة
 حقوق القواعد النحوية، وقائمة الأخطاء الشائعة وأمثلتها، والتلوين، واللوحات:
@@ -34,7 +34,7 @@ SIL Open Font License 1.1، ونصها الكامل في آخر هذا المل�
 
 ================================================================
 
-Arabic Font of Grammar Rules and Common Mistakes (Nahw Font), version 1.01, 2026
+Arabic Font of Grammar Rules and Common Mistakes (Nahw Font), version 1.02, 2027
 
 Copyright (c) 1994 - 2015 by SIL International. All rights reserved.
 Copyright (c) 2018 - 2019 by Khaled Hosny. All rights reverved.
