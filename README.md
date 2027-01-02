@@ -5,7 +5,7 @@
 **إعداد: د. خالد بن سليمان المليفي**
 <br>khalidmfy@gmail.com
 
-**خط يلوّن الخطأ وأنت تكتب.** النسخة 1.02، ٢٠٢٧
+**خط يلوّن الخطأ وأنت تكتب.** النسخة 1.03، ٢٠٢٧
 
 ### [جرّبه الآن في المتصفح بلا تثبيت](https://khalidmfy.github.io/nahw-font/)
 
@@ -44,7 +44,7 @@
 | سافر فاطمة إلى المدينة | سافر | سافرت | تأنيث الفعل |
 | ذهبت محمد إلى المدرسة | ذهبت (برتقالي) | ذهب | تذكير الفعل |
 
-وفي الخط ٦٢ بابًا في القواعد النحوية، وأمثلتها كلها في صفحة التجربة.
+وفي الخط ٦٦ بابًا في القواعد النحوية، وأمثلتها كلها في صفحة التجربة.
 
 ## أمثلة من الأخطاء الشائعة
 
@@ -62,13 +62,24 @@
 | ساهم الطلاب في النجاح | فصيح، ومثله: أسهم |
 | كافة الطلاب حضروا | فصيح، ومثله: جميع |
 
-وفي الخط ٢١ بابًا في الأخطاء الشائعة.
+وفي الخط ٢٣ بابًا في الأخطاء الشائعة.
+
+## الجديد في 1.03
+
+- **«مِن» قبل المثنى:** ينبّه الخط على «أرجو من الطالبان الحضور»، ويسكت بعد السؤال والعلم: «سألت من الطالبان؟».
+- **الفاعل والمفعول بعد الفعل:** «قرأ الطالب الكتابان» خطأ صريح. و«زار الملك الوزيران» برتقالية، لأنها تصح على تقديم المفعول: «زار الملكَ الوزيران».
+- **تعدية الأفعال بحروف الجر:** مئات الأفعال بتصريفاتها، مثل: حجّ إلى البيت، أرغب بالسفر، اضطررنا للانتظار.
+- **صيغ الفعل والضمائر:** يعرف الخط «أنذرهم من»، ويعرف معها: أنذرها، سينذرهم، لم ينذروا، وأعلن عنه.
+- **كلمات لها بديل فصيح، وأبواب أخرى:** نحو 780 تنبيهًا جديدًا في الأخطاء الشائعة، راجعها أكثر من مراجع.
+- **جمل صحيحة كانت تتلون:** «رتبت أموري»، «يذهب شقيقي الأكبر إلى العمل»، «قالت المعلمة: الطالبان متفوقان»، «رأيت فيها معاني جميلة»، «أقنع القاضيَ الدليلان»، «يعرف المدير مَن الموظفون المخلصون»، «لم يبق إلا طفل»، «عاش أرنب ذكي في الغابة».
+
+من ثبّت نسخة سابقة يحذفها من جهازه أولًا، ثم يثبّت هذه.
 
 ## الجديد في 1.02
 
 التمييز بين «مِن» و«مَن» من السياق، بلا حركات. ينبّه الخط على: استفدت من المعلمون، ورسالة من أبوك، ومن هم المسؤولين. ويسكت حيث يصح الاستفهام، مثل: عرفت من المعلمون الجدد.
 
-من ثبّت نسخة سابقة يثبّت هذه مكانها.
+من ثبّت نسخة سابقة يحذفها من جهازه أولًا، ثم يثبّت هذه.
 
 ## الجديد في 1.01
 
@@ -76,12 +87,18 @@
 
 ## استعماله في وورد
 
+**عندك نسخة قديمة؟** احذفها من جهازك أولًا، ثم ثبّت هذه. ولتعرف نسختك: الإعدادات ← إضفاء طابع شخصي ← الخطوط ← Nahw Font، ثم انظر سطر «الإصدار».
+
 1. نزّل الملف [NahwFont.ttf](NahwFont.ttf) وافتحه.
 2. اضغط «تثبيت» (Install).
 3. أغلق وورد ثم افتحه.
 4. اختر من قائمة الخطوط: **Nahw Font**، ثم اكتب.
 
-يعمل بلا إنترنت، ولا يغيّر نصّك. وإن اخترت خطًّا آخر ذهبت الألوان، وبقي كلامك كما كتبته.
+يعمل بلا إنترنت، ولا يغيّر نصّك.
+
+> **تنبيه: بعد أن تنتهي من الكتابة**
+> خط القواعد أداة للمراجعة، لا للنسخة النهائية. فإذا فرغت من التصحيح وأردت أن تطبع المستند أو تصدّره PDF أو ترسله، فحدّد النص كله (Ctrl+A) ثم اختر الخط الذي تريد.
+> تختفي الألوان واللوحات، ويبقى نصك كما كتبته، ويخرج ملف PDF صغير الحجم.
 
 جُرّب في وورد على ويندوز، وصفحة التجربة جُرّبت في كروم.
 
@@ -116,7 +133,7 @@
 
 **By Dr. Khalid Sulaiman Al-Mulaify** · khalidmfy@gmail.com
 
-**An Arabic font that colours grammar mistakes as you type.** Version 1.02, 2027.
+**An Arabic font that colours grammar mistakes as you type.** Version 1.03, 2027.
 
 ### [Try it in your browser, nothing to install](https://khalidmfy.github.io/nahw-font/)
 
@@ -146,13 +163,24 @@ The font works from written grammar rules, topic by topic, and a list of common 
 | استلمت رسالتك | استلمت | تسلمت | Correct, but another word is better |
 | سافر فاطمة إلى المدينة | سافر | سافرت | Feminine verb before a feminine subject |
 
-The font covers 62 grammar topics and 21 topics of common mistakes. All of them, with examples, are on the try-out page.
+The font covers 66 grammar topics and 23 topics of common mistakes. All of them, with examples, are on the try-out page.
+
+## New in 1.03
+
+- ***min* before a dual:** the font marks أرجو من الطالبان الحضور and stays silent after asking and knowing: سألت من الطالبان؟
+- **Subject and object after the verb:** قرأ الطالب الكتابان is a plain mistake. زار الملك الوزيران is orange, because it is right when the object comes first.
+- **Verbs and their prepositions:** hundreds of verbs in all their forms, such as حجّ إلى البيت, أرغب بالسفر, اضطررنا للانتظار.
+- **Verb forms and pronouns:** the font knew أنذرهم من; it now knows أنذرها, سينذرهم, لم ينذروا and أعلن عنه as well.
+- **Words with a better Arabic twin, and more:** about 780 new entries of common mistakes, each reviewed more than once.
+- **Correct sentences that used to be marked:** رتبت أموري, يذهب شقيقي الأكبر إلى العمل, قالت المعلمة: الطالبان متفوقان, رأيت فيها معاني جميلة, أقنع القاضي الدليلان, يعرف المدير من الموظفون المخلصون, لم يبق إلا طفل, عاش أرنب ذكي في الغابة.
+
+If you installed an earlier version, remove it first, then install this one.
 
 ## New in 1.02
 
 The font tells the preposition *min* from the noun *man* by their context, with no vowel signs. It marks استفدت من المعلمون, رسالة من أبوك and من هم المسؤولين, and stays silent where a question is right: عرفت من المعلمون الجدد.
 
-If you installed an earlier version, install this one over it.
+If you installed an earlier version, remove it first, then install this one.
 
 ## New in 1.01
 
@@ -160,10 +188,16 @@ Verb gender with its subject, including personal names: سافر فاطمة, س�
 
 ## Use it in Word
 
+**Have an older version?** Remove it from your computer first, then install this one. To see which version you have: Settings → Personalization → Fonts → Nahw Font, and read the Version line.
+
 1. Download [NahwFont.ttf](NahwFont.ttf) and open it.
 2. Click **Install**.
 3. Close Word and open it again.
 4. Choose **Nahw Font** from the font list and type.
+
+> **Note: when you finish writing**
+> Nahw Font is a reviewing tool, not for the final copy. Before you print, export to PDF or send the document, select all the text (Ctrl+A) and choose the font you want.
+> The colours and labels disappear, your text stays as you wrote it, and the PDF comes out small.
 
 Tested in Word on Windows. The try-out page was tested in Chrome.
 
